@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>首页 - 大学生个人网站</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar" aria-label="主导航">
+      <div class="logo"><a href="index.html">我的个人网站</a></div>
+      <button class="nav-toggle" type="button" aria-label="展开菜单" aria-expanded="false">☰</button>
+      <ul class="nav-menu">
+        <li><a href="index.html" class="active">首页</a></li>
+        <li><a href="about.html">关于我</a></li>
+        <li><a href="projects.html">项目</a></li>
+        <li><a href="contact.html">联系我</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="page">
+    <section class="hero">
+      <img class="avatar" src="assets/images/me.jpg.jpg" alt="我的照片">
+      <h1>你好，我是杨天</h1>
+      <p class="tagline">昆明理工大学机械工程大二学生，方向偏向智能制造与人工智能，平时健身、骑行</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="projects.html">查看我的项目</a>
+        <a class="btn btn-outline" href="contact.html">联系我</a>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">关于我</h2>
+      <div class="card">
+        <p class="muted">我是一名在校大学生，就读于昆明理工大学机械工程专业。现阶段主要学习机械建模、Python 编程、机器学习分类算法，计划往智能制造、AI 交叉方向深耕。课程之外我会做短途环滇骑行锻炼，坚持力量训练，习惯把学到的算法写成可复现代码，完成验证报告，在实践里巩固知识。</p>
+        <a href="about.html">了解更多 →</a>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">精选项目</h2>
+      <div class="grid">
+        <article class="card featured-item">
+          <h3>数据分类算法验证</h3>
+          <p class="muted">使用乳腺癌以外数据集，搭建逻辑回归、SVM、随机森林三种分类模型，完成对比实验，输出可视化图表与标准验证报告。</p>
+          <span class="tag">Python</span>
+        </article>
+        <article class="card featured-item">
+          <h3>机械零件三维建模装配</h3>
+          <p class="muted">使用三维建模软件完成零件绘制、装配仿真练习，熟悉机械结构设计流程，服务机械专业基础课程训练。</p>
+          <span class="tag">Solidworks</span>
+        </article>
+        <article class="card featured-item">
+          <h3>小型物料输送机设计</h3>
+          <p class="muted">设计简易带式输送机，用于小件物料短途输送。选定电机、滚筒、输送带规格，完成传动与机架计算，校核支撑结构，绘制装配图与机架零件图。</p>
+          <span class="tag">CAD</span>
+        </article>
+      </div>
+      <p style="margin-top: 1.25rem;"><a href="projects.html">查看全部项目 →</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year">2026</span> 杨天 · 个人网站模板 · 占位文字请自行替换</p>
+  </footer>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>

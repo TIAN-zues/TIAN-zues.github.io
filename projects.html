@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>项目 - 大学生个人网站</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar" aria-label="主导航">
+      <div class="logo"><a href="index.html">我的个人网站</a></div>
+      <button class="nav-toggle" type="button" aria-label="展开菜单" aria-expanded="false">☰</button>
+      <ul class="nav-menu">
+        <li><a href="index.html">首页</a></li>
+        <li><a href="about.html">关于我</a></li>
+        <li><a href="projects.html" class="active">项目</a></li>
+        <li><a href="contact.html">联系我</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="page">
+    <section class="section">
+      <h1 class="section-title">我的项目</h1>
+      <p class="muted">这里展示我在校期间完成的课程项目，涵盖机器学习、网页开发、机械三维建模与机械装置设计，包含模型对比实验、零件装配建模、输送设备与压力机方案设计，综合体现编程、前端和机械结构设计能力。</p>
+    </section>
+
+    <div class="grid">
+      <article class="card project-card">
+        <figure class="project-thumb"><img src="assets/images/项目一截图.png.png" alt="项目一截图"></figure>
+        <h3>数据分类算法验证</h3>
+        <p class="meta">2026年11月 · 独立完成</p>
+        <p class="muted">使用公开数据集搭建逻辑回归、SVM、随机森林三类分类模型，开展对比实验，输出可视化结果与验证报告，完成最初预期结果。</p>
+        <span class="tag">Python</span>
+        <span class="tag">机器学习</span>
+        <span class="tag">数据可视化</span>
+      </article>
+
+      <article class="card project-card">
+        <figure class="project-thumb"><img src="assets/images/项目二截图.png.png" alt="项目二截图"></figure>
+        <h3>机械零件三维建模装配</h3>
+        <p class="meta">2026年6月 · 独立完成</p>
+        <p class="muted">使用三维建模软件完成零件绘制与装配仿真，熟悉机械结构设计流程，完成机械专业基础课程训练。</p>
+        <span class="tag">SolidWorks</span>
+        <span class="tag">三维建模</span>
+        <span class="tag">装配仿真</span>
+      </article>
+
+      <article class="card project-card">
+        <figure class="project-thumb"><img src="assets/images/项目三截图.png.png" alt="项目三截图"></figure>
+        <h3>小型物料输送机设计</h3>
+        <p class="meta">2026年10月 · 独立完成</p>
+        <p class="muted">设计简易带式输送机，完成电机、滚筒、输送带选型，传动与机架计算、结构校核，绘制装配图与零件图。</p>
+        <span class="tag">机械设计</span>
+        <span class="tag">传动计算</span>
+        <span class="tag">工程制图</span>
+      </article>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year">2026</span> 【你的姓名】 · 个人网站模板 · 占位文字请自行替换</p>
+  </footer>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>

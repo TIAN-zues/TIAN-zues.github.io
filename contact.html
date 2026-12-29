@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>联系我 - 大学生个人网站</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar" aria-label="主导航">
+      <div class="logo"><a href="index.html">我的个人网站</a></div>
+      <button class="nav-toggle" type="button" aria-label="展开菜单" aria-expanded="false">☰</button>
+      <ul class="nav-menu">
+        <li><a href="index.html">首页</a></li>
+        <li><a href="about.html">关于我</a></li>
+        <li><a href="projects.html">项目</a></li>
+        <li><a href="contact.html" class="active">联系我</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="page">
+    <section class="section">
+      <h1 class="section-title">联系我</h1>
+      <p class="muted">欢迎通过以下方式联系我，有项目交流或者学习上的问题都可以留言。</p>
+    </section>
+
+    <div class="contact-grid">
+      <section class="card">
+        <h2 style="margin-top: 0;">联系方式</h2>
+        <ul class="info-list">
+          <li><strong>邮箱</strong>1780134237@qq.com</li>
+          <li><strong>电话</strong>17842856703</li>
+          <li><strong>微信</strong>yttian0315</li>
+          <li><strong>地址</strong>昆明理工大学呈贡校区</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2 style="margin-top: 0;">给我留言</h2>
+        <form id="contact-form" action="https://formsubmit.co/1780134237@qq.com" method="POST" novalidate>
+          <input type="hidden" name="_subject" value="个人网站留言">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <div class="form-field">
+            <label for="name">姓名</label>
+            <input type="text" id="name" name="name" placeholder="你的姓名" required>
+          </div>
+          <div class="form-field">
+            <label for="email">邮箱</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required>
+          </div>
+          <div class="form-field">
+            <label for="message">留言内容</label>
+            <textarea id="message" name="message" rows="5" placeholder="想说的话……" required></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit">发送留言</button>
+          <p class="form-note" id="form-note" role="status"></p>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year">2026</span> 【你的姓名】 · 个人网站模板 · 占位文字请自行替换</p>
+  </footer>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>
